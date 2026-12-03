@@ -24,7 +24,7 @@ documentation and news.
   for pressbox on Android.
 - [birdland](@/projects/birdland.md): a modular Quickshell desktop shell for
   Niri, managed with Nix and Home Manager.
-- [base24-themes](@/projects/base24-themes.md): Base24 color schemes for Nix,
+- [base24-themes](@/projects/twinight.md): Base24 color schemes for Nix,
   with format converters and a NixOS and Home Manager module.
 - [devfmt](@/projects/devfmt.md): one formatting setup for all of these repos, a
   flake-parts module built on treefmt-nix.
