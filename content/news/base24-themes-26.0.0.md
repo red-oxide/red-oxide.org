@@ -7,7 +7,7 @@ date = 2026-11-22
 tags = ["base24-themes", "release", "nix", "nixos", "home-manager", "theming"]
 +++
 
-[base24-themes](@/projects/base24-themes.md) 26.0.0 is tagged: the first release
+[base24-themes](@/projects/twinight.md) 26.0.0 is tagged: the first release
 of my Base24 color schemes for Nix. It ships twelve themes, converters to the
 formats my desktop and apps read them in, and one module for NixOS and Home
 Manager.
@@ -33,7 +33,7 @@ Manager.
   oxide red, dark oxide and plate white.
 
 The
-[gallery](https://github.com/red-oxide/base24-themes/blob/v26.0.0/docs/gallery.md)
+[gallery](https://github.com/red-oxide/twinight/blob/v26.0.0/docs/gallery.md)
 shows all twelve, each linking to its full palette.
 
 **Readable by test.** Every accent, `base08` to `base0F`, reaches WCAG AA
@@ -53,7 +53,7 @@ It's exported as `nixosModules.default` and `homeModules.default`;
 `homeManagerModules` still works as the older name.
 
 The
-[changelog](https://github.com/red-oxide/base24-themes/blob/v26.0.0/CHANGELOG.md)
+[changelog](https://github.com/red-oxide/twinight/blob/v26.0.0/CHANGELOG.md)
 has everything.
 
 ## Getting it
@@ -82,7 +82,7 @@ Pin the release and import the module:
 ```
 
 The
-[usage guide](https://github.com/red-oxide/base24-themes/blob/v26.0.0/docs/usage.md)
+[usage guide](https://github.com/red-oxide/twinight/blob/v26.0.0/docs/usage.md)
 covers the library, defining your own theme, and the module's options.
 
 ## Version numbers
