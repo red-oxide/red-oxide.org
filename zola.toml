@@ -25,7 +25,10 @@ zola_version = "0.23.6"
 # rivet's settings (themes/rivet/README.md)
 [extra.rivet]
 feed_image = "logo-512.png"
-footer_links = [{ name = "MIT / CC BY 4.0", path = "license/" }]
+footer_links = [
+  { name = "MIT / CC BY 4.0", path = "license/" },
+  { name = "privacy", path = "privacy/" },
+]
 hero_image = { src = "logo.svg", size = 128, shape = "square" }
 logo = "logo.svg"
 nav = [
