@@ -19,9 +19,9 @@ With your permission, 7th Inning reads these from Apple Health:
 - lean body mass
 - body mass index (BMI)
 
-These usually come from a smart scale's app, such as EufyLife, that writes to
-Apple Health. 7th Inning uses them only to show your progress, trends,
-milestones and forecasts in the app and its widgets.
+These usually come from a smart scale's app that writes to Apple Health.
+7th Inning uses them only to show your progress, trends, milestones and
+forecasts in the app and its widgets.
 
 When you add a weight by hand, 7th Inning saves it to Apple Health. It can
 delete only the entries it added.
