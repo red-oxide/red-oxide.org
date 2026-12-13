@@ -38,16 +38,18 @@ Pound by Pound stores:
 
 - your goal (starting weight and date, goal weight, optional target date and
   milestone settings) and your past goals
+- if you use pregnancy tracking, each pregnancy's due date, end date, weight
+  before pregnancy, height and whether it's twins
 - your preferences, such as pounds or kilograms, forecast settings and
   reminder times
 - a small summary of your progress (current trend weight, progress toward your
   goal and your next milestone) that its widgets read
 
 These are kept in the app's own storage on your device and in an App Group
-shared only with its widgets. If you're signed in to iCloud, your goals and
-preferences are also kept in your own iCloud account, using Apple's iCloud
-key-value storage, so they come back on a new phone or after reinstalling the
-app. That copy is in your iCloud account, managed by Apple; it is not sent to
+shared only with its widgets. If you're signed in to iCloud, your goals,
+pregnancies and preferences are also kept in your own iCloud account, using
+Apple's iCloud key-value storage, so they come back on a new phone or after
+reinstalling the app. That copy is in your iCloud account, managed by Apple; it is not sent to
 us and we can't see it. You can turn off iCloud for Pound by Pound in Settings,
 then your name, then iCloud.
 
