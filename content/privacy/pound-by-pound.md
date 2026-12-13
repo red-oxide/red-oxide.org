@@ -34,23 +34,32 @@ app: open your profile, then Apps, then Pound by Pound.
 
 ## What the app stores
 
-Pound by Pound stores, on your device only:
+Pound by Pound stores:
 
 - your goal (starting weight and date, goal weight, optional target date and
-  milestone settings)
-- your preferences, such as pounds or kilograms
+  milestone settings) and your past goals
+- your preferences, such as pounds or kilograms, forecast settings and
+  reminder times
 - a small summary of your progress (current trend weight, progress toward your
   goal and your next milestone) that its widgets read
 
-This is kept in the app's own storage and an App Group shared only with its
-widgets. Like other app data, it is included in your device backups, such as
-iCloud Backup if you have it turned on. Deleting the app deletes it. Your
-weigh-ins themselves stay in Apple Health, where you manage them.
+These are kept in the app's own storage on your device and in an App Group
+shared only with its widgets. If you're signed in to iCloud, your goals and
+preferences are also kept in your own iCloud account, using Apple's iCloud
+key-value storage, so they come back on a new phone or after reinstalling the
+app. That copy is in your iCloud account, managed by Apple; it is not sent to
+us and we can't see it. You can turn off iCloud for Pound by Pound in Settings,
+then your name, then iCloud.
+
+Like other app data, what's on your device is included in your device backups,
+such as iCloud Backup if you have it turned on. Deleting the app deletes it from
+your device. Your weigh-ins themselves stay in Apple Health, where you manage
+them.
 
 ## Notifications
 
-Milestone notifications are created on your device by the app itself. No
-notification service or server is involved.
+Milestone notifications, weigh-in reminders and weekly summaries are created on
+your device by the app itself. No notification service or server is involved.
 
 ## Feedback
 
