@@ -76,4 +76,4 @@ repository](https://github.com/red-oxide/red-oxide.org).
 
 Questions about this policy: [chris@red-oxide.org](mailto:chris@red-oxide.org),
 or open an issue at
-[github.com/red-oxide/seventh-inning](https://github.com/red-oxide/seventh-inning/issues).
+[github.com/red-oxide/pound-by-pound](https://github.com/red-oxide/pound-by-pound/issues).
