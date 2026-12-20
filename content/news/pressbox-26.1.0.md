@@ -45,21 +45,21 @@ were made, so a device coming back online doesn't undo newer ones.
 file to copy. The [manual](https://pressbox.red-oxide.org/reference/manual/)
 covers all of them, and every key in `pressbox.toml`.
 
-**Artwork.** The server fetches feed and episode artwork once, scales it down and
-keeps it, so clients don't each download full-size images from every podcast's
-host.
+**Artwork.** The server fetches feed and episode artwork once, scales it down
+and keeps it, so clients don't each download full-size images from every
+podcast's host.
 
 **WebSub.** Feeds that have a hub arrive within seconds. This is off unless you
 set `publicUrl`, as the hub has to be able to reach your server from the
 internet.
 
-**Devices and feed requests.** Clients can list where you're signed in and sign a
-device out, and ask for a feed to be added. `pressboxctl requests` prints the
+**Devices and feed requests.** Clients can list where you're signed in and sign
+a device out, and ask for a feed to be added. `pressboxctl requests` prints the
 requests as configuration to paste.
 
-**Terminal and desktop clients.** Both have the live updates, the device list and
-feed requests. The desktop client also shows artwork, and signing out of it now
-revokes its token on the server.
+**Terminal and desktop clients.** Both have the live updates, the device list
+and feed requests. The desktop client also shows artwork, and signing out of it
+now revokes its token on the server.
 
 **Fixes.** `fullText` works under the NixOS module again; the service's sandbox
 had been blocking it. Items with no id, link or title no longer keep coming back
@@ -91,10 +91,10 @@ If you're new to pressbox, start with the
 
 ## The apps
 
-The iPhone app has a release to go with this one:
-[pressbox-darwin 26.1.0](@/news/pressbox-darwin-26.1.0.md). The
-[Android app](@/projects/pressbox-android.md) supports the new server features as
-well, but doesn't have a release yet.
+The iPhone app has a release to go with this one: [pressbox-darwin
+26.1.0](@/news/pressbox-darwin-26.1.0.md). The [Android
+app](@/projects/pressbox-android.md) supports the new server features as well,
+but doesn't have a release yet.
 
 ## What's next
 
