@@ -38,6 +38,7 @@ nav = [
 ]
 og_image = { path = "logo-512.png", width = 512, height = 512 }
 recent = { section = "news/_index.md", count = 5, heading = "Latest news", empty = "No news yet." }
+theme = "red-oxide"
 
 [markdown]
 github_alerts = true
